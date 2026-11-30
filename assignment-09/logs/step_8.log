@@ -1,0 +1,8 @@
+                Application-Id	    Application-Name	    Application-Type	      User	     Queue	             State	       Final-State	       Progress	                       Tracking-URL
+application_1796032964456_0009	streamjob12060955210836126559.jar	           MAPREDUCE	  abhishek	root.default	          FINISHED	            FAILED	           100%	http://Abhishek-Vanahalli.localdomain:19888/jobhistory/job/job_1796032964456_0009
+2026-11-30 10:59:24,077 INFO client.DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at /0.0.0.0:8032
+File /tmp/logs/abhishek/logs-tfile/application_1796032964456_0009 does not exist.
+File /tmp/logs/abhishek/bucket-logs-tfile/0009/application_1796032964456_0009 does not exist.
+
+Can not find any log file matching the pattern: [ALL] for the application: application_1796032964456_0009
+Can not find the logs for the application: application_1796032964456_0009 with the appOwner: abhishek

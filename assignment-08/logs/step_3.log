@@ -1,0 +1,7 @@
+2026-11-30 10:17:44,284 INFO mapreduce.Job:  map 0% reduce 0%
+2026-11-30 10:17:55,576 INFO mapreduce.Job:  map 100% reduce 0%
+2026-11-30 10:18:02,651 INFO mapreduce.Job:  map 100% reduce 100%
+		Map input records=190
+		Map output records=1012
+		Reduce input groups=451
+		Reduce output records=451

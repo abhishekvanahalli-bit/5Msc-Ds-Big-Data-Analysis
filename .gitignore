@@ -1,0 +1,4 @@
+*.csv
+local_out.txt
+*.jar
+__pycache__/

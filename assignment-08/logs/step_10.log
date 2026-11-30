@@ -1,0 +1,7 @@
+Total number of applications (application-types: [], states: [FINISHED] and tags: []):5
+                Application-Id	    Application-Name	    Application-Type	      User	     Queue	             State	       Final-State	       Progress	                       Tracking-URL
+application_1796032964456_0005	   word count custom	           MAPREDUCE	  abhishek	root.default	          FINISHED	         SUCCEEDED	           100%	http://Abhishek-Vanahalli.localdomain:19888/jobhistory/job/job_1796032964456_0005
+application_1796032964456_0002	          word count	           MAPREDUCE	  abhishek	root.default	          FINISHED	         SUCCEEDED	           100%	http://Abhishek-Vanahalli.localdomain:19888/jobhistory/job/job_1796032964456_0002
+application_1796032964456_0001	              distcp	           MAPREDUCE	  abhishek	root.default	          FINISHED	         SUCCEEDED	           100%	http://Abhishek-Vanahalli.localdomain:19888/jobhistory/job/job_1796032964456_0001
+application_1796032964456_0004	   word count custom	           MAPREDUCE	  abhishek	root.default	          FINISHED	         SUCCEEDED	           100%	http://Abhishek-Vanahalli.localdomain:19888/jobhistory/job/job_1796032964456_0004
+application_1796032964456_0003	          word count	           MAPREDUCE	  abhishek	root.default	          FINISHED	         SUCCEEDED	           100%	http://Abhishek-Vanahalli.localdomain:19888/jobhistory/job/job_1796032964456_0003

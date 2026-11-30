@@ -1,0 +1,85 @@
+2026-11-30 10:23:30,284 INFO client.DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at /0.0.0.0:8032
+2026-11-30 10:23:35,438 INFO mapreduce.JobResourceUploader: Disabling Erasure Coding for path: /tmp/hadoop-yarn/staging/abhishek/.staging/job_1796032964456_0003
+2026-11-30 10:23:36,155 INFO input.FileInputFormat: Total input files to process : 3
+2026-11-30 10:23:36,238 INFO mapreduce.JobSubmitter: number of splits:3
+2026-11-30 10:23:36,486 INFO mapreduce.JobSubmitter: Submitting tokens for job: job_1796032964456_0003
+2026-11-30 10:23:36,486 INFO mapreduce.JobSubmitter: Executing with tokens: []
+2026-11-30 10:23:36,705 INFO conf.Configuration: resource-types.xml not found
+2026-11-30 10:23:36,706 INFO resource.ResourceUtils: Unable to find 'resource-types.xml'.
+2026-11-30 10:23:36,860 INFO impl.YarnClientImpl: Submitted application application_1796032964456_0003
+2026-11-30 10:23:36,896 INFO mapreduce.Job: The url to track the job: http://Abhishek-Vanahalli.localdomain:8088/proxy/application_1796032964456_0003/
+2026-11-30 10:23:36,897 INFO mapreduce.Job: Running job: job_1796032964456_0003
+2026-11-30 10:23:51,117 INFO mapreduce.Job: Job job_1796032964456_0003 running in uber mode : false
+2026-11-30 10:23:51,118 INFO mapreduce.Job:  map 0% reduce 0%
+2026-11-30 10:23:59,356 INFO mapreduce.Job:  map 67% reduce 0%
+2026-11-30 10:24:00,370 INFO mapreduce.Job:  map 100% reduce 0%
+2026-11-30 10:24:07,453 INFO mapreduce.Job:  map 100% reduce 50%
+2026-11-30 10:24:08,461 INFO mapreduce.Job:  map 100% reduce 100%
+2026-11-30 10:24:09,480 INFO mapreduce.Job: Job job_1796032964456_0003 completed successfully
+2026-11-30 10:24:09,575 INFO mapreduce.Job: Counters: 55
+	File System Counters
+		FILE: Number of bytes read=6080
+		FILE: Number of bytes written=1558581
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+		HDFS: Number of bytes read=7510
+		HDFS: Number of bytes written=4176
+		HDFS: Number of read operations=19
+		HDFS: Number of large read operations=0
+		HDFS: Number of write operations=4
+		HDFS: Number of bytes read erasure-coded=0
+	Job Counters 
+		Killed reduce tasks=1
+		Launched map tasks=3
+		Launched reduce tasks=2
+		Data-local map tasks=3
+		Total time spent by all maps in occupied slots (ms)=19331
+		Total time spent by all reduces in occupied slots (ms)=9864
+		Total time spent by all map tasks (ms)=19331
+		Total time spent by all reduce tasks (ms)=9864
+		Total vcore-milliseconds taken by all map tasks=19331
+		Total vcore-milliseconds taken by all reduce tasks=9864
+		Total megabyte-milliseconds taken by all map tasks=19794944
+		Total megabyte-milliseconds taken by all reduce tasks=10100736
+	Map-Reduce Framework
+		Map input records=190
+		Map output records=1012
+		Map output bytes=10479
+		Map output materialized bytes=6104
+		Input split bytes=348
+		Combine input records=1012
+		Combine output records=462
+		Reduce input groups=451
+		Reduce shuffle bytes=6104
+		Reduce input records=462
+		Reduce output records=451
+		Spilled Records=924
+		Shuffled Maps =6
+		Failed Shuffles=0
+		Merged Map outputs=6
+		GC time elapsed (ms)=330
+		CPU time spent (ms)=5560
+		Physical memory (bytes) snapshot=1355120640
+		Virtual memory (bytes) snapshot=13675716608
+		Total committed heap usage (bytes)=893386752
+		Peak Map Physical memory (bytes)=331423744
+		Peak Map Virtual memory (bytes)=2732654592
+		Peak Reduce Physical memory (bytes)=219287552
+		Peak Reduce Virtual memory (bytes)=2741719040
+	Shuffle Errors
+		BAD_ID=0
+		CONNECTION=0
+		IO_ERROR=0
+		WRONG_LENGTH=0
+		WRONG_MAP=0
+		WRONG_REDUCE=0
+	File Input Format Counters 
+		Bytes Read=7162
+	File Output Format Counters 
+		Bytes Written=4176
+Found 3 items
+-rw-r--r--   1 abhishek supergroup          0 2026-11-30 10:24 /user/25122026/a8/out2_multi/_SUCCESS
+-rw-r--r--   1 abhishek supergroup       2218 2026-11-30 10:24 /user/25122026/a8/out2_multi/part-r-00000
+-rw-r--r--   1 abhishek supergroup       1958 2026-11-30 10:24 /user/25122026/a8/out2_multi/part-r-00001
+0
