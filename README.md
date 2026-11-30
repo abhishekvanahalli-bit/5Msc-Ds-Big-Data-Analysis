@@ -32,9 +32,3 @@
 - Python
 - Java
 - Bash and AWK
-
-## Repository Contents
-This repository contains ten individual assignment reports documenting practical implementation, Linux commands, Hadoop operations, execution screenshots, experimental results and theoretical explanations.
-
-## Purpose
-Academic submission for the MDS571A Big Data Analytics course.
