@@ -1,4 +1,0 @@
-added manifest
-adding: WordCountMod.class(in = 1530) (out= 839)(deflated 45%)
-adding: WordCountMod$TokenizerMapper.class(in = 1863) (out= 835)(deflated 55%)
-adding: WordCountMod$IntSumReducer.class(in = 1756) (out= 746)(deflated 57%)
